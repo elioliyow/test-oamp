@@ -1,0 +1,43 @@
+{
+  "mode": "tts",
+  "absence_days": 7,
+  "min_gap_seconds": 4,
+
+  "events": {
+    "first_visit":  true,
+    "returning":    true,
+    "absence":      true,
+    "finish":       false
+  },
+
+  "phrases": {
+    "first_visit": [
+      "Halo {nick}! Selamat datang."
+    ],
+    "returning": [
+      "Haii {nick}! Yuk main block lagi.",
+      "Halo {nick}! Senang ketemu kamu lagi.",
+      "{nick}, kamu datang! Ayo main."
+    ],
+    "absence": [
+      "Eh {nick}, udah lama ya nggak main! Aku kangen.",
+      "{nick}! Akhirnya datang juga. Udah lama nih."
+    ],
+    "finish": [
+      "Selamat {nick}, kamu hebat!"
+    ]
+  },
+
+  "wav_fallback": {
+    "first_visit": "keren_banget",
+    "returning":   "ayo_semangat",
+    "absence":     "ayo_semangat",
+    "finish":      null
+  },
+
+  "tts": {
+    "engine": "pyttsx3",
+    "rate": 165,
+    "cache_dir": "plugins/data/tts_cache"
+  }
+}

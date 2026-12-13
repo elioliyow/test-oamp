@@ -1,0 +1,3 @@
+{
+  "enabled": ["voice", "face_id"]
+}

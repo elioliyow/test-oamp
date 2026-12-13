@@ -1,0 +1,48 @@
+{
+  "uid": "",
+  "mode": "training",
+  "nick_name": "elio",
+  "gender": "Perempuan",
+  "age": 20,
+  "task01": 9.93,
+  "task02": 12.41,
+  "task03": 10.28,
+  "task04": 17.13,
+  "task05": 15.95,
+  "task06": 13.57,
+  "task07": 13.58,
+  "task08": 12.2,
+  "task_avg": 13.13125,
+  "session_insights": {
+    "total_time": 105.05,
+    "average_time": 13.13125,
+    "completed_levels": 8,
+    "fastest_level": 1,
+    "fastest_time": 9.93,
+    "slowest_level": 4,
+    "slowest_time": 17.13
+  },
+  "cognitive_age": 36,
+  "visuo_spatial": 84,
+  "cog_age_list": [
+    24,
+    36,
+    26,
+    47,
+    44,
+    38,
+    38,
+    35
+  ],
+  "variant_list": [
+    "1d",
+    "2a",
+    "3a",
+    "4a",
+    "5a",
+    "6b",
+    "7b",
+    "8a"
+  ],
+  "client_ts": 1796866511
+}

@@ -1,0 +1,34 @@
+{
+  "greet": [
+    "Haii {nick}! Yuk main block lagi.",
+    "Halo {nick}! Senang ketemu kamu lagi.",
+    "{nick}, kamu datang! Ayo main."
+  ],
+  "unknown": [
+    "Halo! Kita belum kenalan. Ketik namamu dan pilih kelasmu ya."
+  ],
+  "enroll_start": [
+    "Sekarang lihat ke kamera ya. Tetap diam sebentar."
+  ],
+  "enroll_keep": [
+    "Bagus, tetap lihat kamera."
+  ],
+  "too_far": [
+    "Dekatkan wajahmu sedikit."
+  ],
+  "too_close": [
+    "Mundur sedikit ya."
+  ],
+  "enroll_done": [
+    "Selesai! Kamu sudah terdaftar."
+  ],
+  "enroll_fail": [
+    "Maaf, wajahmu belum terekam. Yuk coba lagi."
+  ],
+  "duplicate": [
+    "Wajahmu sudah terdaftar sebelumnya. Coba duduk di depan kamera lagi ya."
+  ],
+  "backend_fail": [
+    "Maaf, server belum bisa dihubungi. Panggil bapak atau ibu guru ya."
+  ]
+}

@@ -1,0 +1,15 @@
+# Dependensi face_service. Dipasang di environment TERPISAH (face_venv, Python 3.12):
+#   py -3.12 -m venv face_venv
+#   face_venv\Scripts\python -m pip install -r requirements_face.txt
+#
+# face_service tidak memakai torch/opencv/mediapipe, jadi JANGAN pasang requirements.txt di sini.
+requests
+python-dotenv
+customtkinter
+pyttsx3
+
+# rsid_py TIDAK dipasang lewat pip. Ia dibuat dari SDK RealSenseID 0.25.0 (rsid_py.cp312-win_amd64.pyd).
+# Taruh dua file ini di folder proyek (sejajar main.py):
+#   rsid_py.cp312-win_amd64.pyd    <- D:\rsid_0.25.0\build\lib\Release
+#   rsid.dll                       <- D:\rsid_0.25.0\build\bin\Release
+# Cek dengan: python -m face_service --check
